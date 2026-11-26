@@ -1,12 +1,6 @@
 # special-giggle
-lol 
-
-Voici un résumé clair et structuré du README que tu as ouvert
-github.com
-
----
-
-📝 Résumé du README special‑giggle
+- un salon où tout se décide , où il faut saisir la faille pour arrêter celui qui tient tout
+- un salon qui sert de quartier génral, om il faut stopper le tyran en saisissant une opportunité unique
 
 L’histoire décrit un couple d’influenceurs issus d’une prestigieuse école de musique. Ils ont une relation intense, presque théâtrale, et veulent « tirailler le cœur » de ceux qui ne partagent pas leur passion musicale. Leur attitude est présentée comme celle de guerriers symboliques, pas violents mais émotionnellement redoutables.
 
